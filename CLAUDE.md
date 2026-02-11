@@ -74,12 +74,15 @@ Skills auto-activate based on the code you're editing. No manual loading needed.
 
 ## Using with Your Projects
 
-Each project should have its own `CLAUDE.md` at the root with project-specific info. See `examples/` for templates:
+**IMPORTANT: Read [WORKFLOW.md](WORKFLOW.md) for the complete guide on how to start and work with projects.**
 
-- `examples/backend-nestjs/CLAUDE.md` — NestJS + Prisma + MySQL backend template
-- `examples/frontend-nuxt/CLAUDE.md` — Nuxt 4 + Vuetify frontend template
-
-The global skills handle generic patterns. Your project's CLAUDE.md handles business rules, architecture decisions, and project-specific commands.
+Key points:
+- Always open Claude Code INSIDE the project directory, never from a parent folder
+- Each project gets its own `CLAUDE.md` with project-specific rules and commands
+- Skills auto-activate based on the code you're editing — no manual loading
+- Templates available in `examples/` to kickstart new projects:
+  - `examples/backend-nestjs/CLAUDE.md` — NestJS + Prisma + MySQL backend
+  - `examples/frontend-nuxt/CLAUDE.md` — Nuxt 4 + Vuetify frontend
 
 ## Commit Convention
 
